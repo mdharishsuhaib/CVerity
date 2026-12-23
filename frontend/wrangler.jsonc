@@ -20,7 +20,7 @@
   // Runtime variables for the Worker. BACKEND_URL is where /api/* is proxied (the Render backend).
   // It is not a secret (browsers can see which API they talk to), so it lives here and ships with every deploy.
   "vars": {
-    "BACKEND_URL": "https://cverity-api.onrender.com"
+    "BACKEND_URL": "https://cverity-failover-router.mdharishsuhaib.workers.dev"
   },
   // Serve on https://cverity.<subdomain>.workers.dev and give each non-production upload its own preview URL.
   "workers_dev": true,
